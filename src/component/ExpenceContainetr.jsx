@@ -5,12 +5,7 @@ import History from './History'
 import BalanceContainer from './BalanceContainer'
 
 function ExpenceContainetr() {
-  // Initial state as array (never undefined)
-  // const xpence = [
-  //   { id: uid(), title: 'food', amount: 300 },
-  //   { id: uid(), title: 'party', amount: 300 }
-  // ]
-
+ 
   const [Expense, setExpense] = useState([])
   async function getExpence() {
     try {
